@@ -12,7 +12,7 @@
 - The user can deploy a jar file to a Linux Java SE Web App by:
   - Right-click a .jar file to deploy it
   - Right-click the Java Web App in App Service Explorer
-    - Will prompt all the war files in the workspace, or the user can browse to select one
+    - Will prompt all the jar files in the workspace, or the user can browse to select one
   - The user will be prompted to enter a port to configure the application settings if there is not "PORT" configuration in app settings
   - The user will not be disturbed if there is already a "PORT" configuration in app settings
 - The user could press ESC from the port input dialog to cancel the deploy
