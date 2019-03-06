@@ -1,0 +1,17 @@
+## Create App Service
+- Can create: Tomcat 8.5, Tomcat 9.0, Java SE, WildFly
+- If the workspace root contains `pom.xml` or `build.gradle`, the user will only be asked website name and runtime stack. (**PricingTier defaults to P1v2, OS defaults to Linux**)
+
+## Deploy
+- The user can deploy a war file to a Linux Java Tomcat & WildFly Web App by:
+  - Right-click a .war file to deploy it
+  - Right-click the Java Web App in App Service Explorer
+    - Will prompt all the war files in the workspace, or the user can browse to select one
+- The user can deploy a jar file to a Linux Java SE Web App by:
+  - Right-click a .jar file to deploy it
+  - Right-click the Java Web App in App Service Explorer
+    - Will prompt all the war files in the workspace, or the user can browse to select one
+  - The user will be prompted to enter a port to configure the application settings if there is not "PORT" configuration in app settings
+  - The user will not be disturbed if there is already a "PORT" configuration in app settings
+- The user could press ESC from the port input dialog to cancel the deploy
+- The user could not get "Deploy to Web App..." command when right-clicking a file whose extension is not jar or war
