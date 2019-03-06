@@ -1,6 +1,8 @@
 ## Create App Service
 - Can create: Tomcat 8.5, Tomcat 9.0, Java SE, WildFly
-- If the workspace root contains `pom.xml` or `build.gradle`, the user will only be asked website name and runtime stack. (**PricingTier defaults to P1v2, OS defaults to Linux**)
+- Smart Default
+  - If the workspace root path contains `pom.xml` or `build.gradle`, the user will only be asked website name and runtime stack. (**PricingTier defaults to P1v2, OS defaults to Linux**)
+  - Otherwise, the user will be asked for all the options.
 
 ## Deploy
 - The user can deploy a war file to a Linux Java Tomcat & WildFly Web App by:
