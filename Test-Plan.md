@@ -1,5 +1,14 @@
+## Available Linux Web App Runtime
+- Java 8
+- Tomcat 8.5 - Java 8
+- Tomcat 9.0 - Java 8
+- WildFly 14 - Java 8 [Preview]
+- Java 11
+- Tomcat 8.5 - Java 11
+- Tomcat 9.0 - Java 11
+
 ## Create App Service
-- Can create: Tomcat 8.5, Tomcat 9.0, Java SE, WildFly
+- Can create new Web App with the different runtime stacks above
 - Smart Default
   - If the workspace root path contains `pom.xml` or `build.gradle`, the user will only be asked website name and runtime stack. (**PricingTier defaults to P1v2, OS defaults to Linux**)
   - Otherwise, the user will be asked for all the options.
