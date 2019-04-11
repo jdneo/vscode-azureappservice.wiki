@@ -33,10 +33,8 @@
 - Java 11
   - 11.0.2 (Azul) (Newest)
 - Java Container
-  - Tomcat
-    - 9.0 (Auto-Update)
-  - Jetty
-    - 9.3 (Auto-Update)
+  - Tomcat 9.0 (Auto-Update)
+  - Jetty 9.3 (Auto-Update)
 
 ## Create App Service
 - Can create new Web App with the different runtime stacks above
