@@ -27,15 +27,6 @@
 - Tomcat 8.5 - Java 11
 - Tomcat 9.0 - Java 11
 
-## Windows Web App Runtime for Testing
-- Java 8
-  - 1.8.0_181 (Azul) (Newest)
-- Java 11
-  - 11.0.2 (Azul) (Newest)
-- Java Container
-  - Tomcat 9.0 (Auto-Update)
-  - Jetty 9.3 (Auto-Update)
-
 ## Create App Service
 - Can create new Web App with the different runtime stacks above
 - Smart Default
