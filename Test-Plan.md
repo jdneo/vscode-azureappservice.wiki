@@ -49,5 +49,5 @@
 
 ## Deploy to Slot
 - Can create a new slot from the explorer
-- Can Deploy to that slot
+- Can deploy to the slot
 - Can access the website after deployment finished
