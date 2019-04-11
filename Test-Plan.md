@@ -1,3 +1,23 @@
+## How to test in dev environment
+### Prepare extension repo
+1. clone https://github.com/Microsoft/vscode-azureappservice
+2. cd vscode-azureappservice
+3. npm install
+
+### Prepare dependency repo
+1. clone https://github.com/Microsoft/vscode-azuretools
+2. cd vscode-azuretools/appservice
+3. npm install
+4. npm run build
+5. npm link
+
+### Link dependency
+1. under the extension folder (vscode-azureappservice)
+2. npm link vscode-azureappservice
+
+### Run
+1. Hit `F5`
+
 ## Available Linux Web App Runtime
 - Java 8
 - Tomcat 8.5 - Java 8
