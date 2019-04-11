@@ -61,3 +61,8 @@
   - The user will not be disturbed if there is already a "PORT" configuration in app settings
 - The user could press ESC from the port input dialog to cancel the deploy
 - The user could not get "Deploy to Web App..." command when right-clicking a file whose extension is not jar or war
+
+## Deploy to Slot
+- Can create a new slot from the explorer
+- Can Deploy to that slot
+- Can access the website after deployment finished
