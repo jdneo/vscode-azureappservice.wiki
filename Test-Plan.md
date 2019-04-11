@@ -29,17 +29,13 @@
 
 ## Windows Web App Runtime for Testing
 - Java 8
-  - 1.8 (Auto-Update)
   - 1.8.0_181 (Azul) (Newest)
 - Java 11
-  - 11 (Auto-Update)
   - 11.0.2 (Azul) (Newest)
 - Java Container
   - Tomcat
-    - 8.5 (Auto-Update)
     - 9.0 (Auto-Update)
   - Jetty
-    - 9.1 (Auto-Update)
     - 9.3 (Auto-Update)
 
 ## Create App Service
